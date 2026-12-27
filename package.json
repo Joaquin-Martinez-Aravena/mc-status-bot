@@ -1,7 +1,7 @@
 {
   "name": "mc-status-bot",
   "version": "1.0.0",
-  "description": "Discord bot to check a Minecraft (Aternos) server status via mcsrvstat.us",
+  "description": "Bot de Discord que muestra el estado y los jugadores de un servidor de Minecraft, y avisa cuando se enciende o se apaga",
   "main": "index.js",
   "type": "commonjs",
   "scripts": {
@@ -9,7 +9,8 @@
     "test": "node --test"
   },
   "dependencies": {
-    "discord.js": "^14.16.3",
+    "discord.js": "^14.29.0",
     "dotenv": "^16.4.5"
-  }
+  },
+  "license": "MIT"
 }
